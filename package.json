@@ -3,20 +3,19 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "nuxt build",
     "dev": "nuxt dev",
+    "dev:dev": "nuxt dev --dotenv .env.dev",
+    "dev:prod": "nuxt dev --dotenv .env.prod",
+    "build": "nuxt build",
+    "build:dev": "nuxt build --dotenv .env.dev",
+    "build:prod": "nuxt build --dotenv .env.prod",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxt/eslint": "^1.12.1",
-    "@nuxt/fonts": "^0.12.1",
-    "@nuxt/hints": "^1.0.0-alpha.5",
-    "@nuxt/icon": "^2.1.1",
-    "@nuxt/image": "^2.0.0",
-    "@nuxt/test-utils": "^3.21.0",
-    "eslint": "^9.39.2",
+    "express": "^5.2.1",
+    "express-openapi-validator": "^5.6.1",
     "nuxt": "^4.2.2",
     "vue": "^3.5.26",
     "vue-router": "^4.6.4"
